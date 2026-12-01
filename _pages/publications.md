@@ -33,13 +33,16 @@ author_profile: true
 <header class="paper-header">
 <div class="paper-heading">
 <h3 class="paper-title">Faith, Interrupted: Can States Change Identity?</h3>
-<a href="https://www.dropbox.com/scl/fi/umelmbssl4e4jy5mwjent/Sofiana_JMP.pdf?rlkey=0jyv2ujfcj734q8zrns5lqebj&e=1&dl=0" style="text-decoration: none;">
+<a href="https://www.dropbox.com/scl/fi/umelmbssl4e4jy5mwjent/Sofiana_JMP.pdf?rlkey=0jyv2ujfcj734q8zrns5lqebj&amp;e=1&amp;dl=0" style="text-decoration: none;">
 <span style="background-color: #003366; color: white; font-weight: bold; padding: 3px 10px; border-radius: 4px; font-size: 13px; margin-left: 8px;">Link</span>
 </a>
 </div>
+</header>
 
-*Can a state force people to change their identity, or only how they express it?*
-<br>
+<div class="paper-body" markdown="1">
+<div class="paper-text" markdown="1">
+
+<p><em>Can a state force people to change their identity, or only how they express it?</em></p>
 
 <div class="paper-abstract">
 <p>Can authoritarian states reshape identity by policing visible markers? We study Albania's 1967 religion ban using administrative records for four million citizens and post-Communist surveys. The campaign sharply reduced religious naming and promoted secular Albanian names, especially in less literate districts where anticipated monitoring and the costs of noncompliance may have been greater. Larger naming declines were associated with modestly more out-group marriage among younger men, but not among older cohorts. Later-born cohorts report weaker religious socialization but no broad changes in current religiosity or political values. Coercion can change public identity without broadly remaking private conviction.</p>
@@ -55,12 +58,17 @@ author_profile: true
 </p>
 
 </div>
-<figure class="paper-figure"><a href="{{ "/images/papers/deviation_estimator_avg.png" | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge figure: Faith, Interrupted: Can States Change Identity?"><img src="{{ "/images/papers/deviation_estimator.png" | relative_url }}" alt="Figure for Faith, Interrupted: Can States Change Identity?" loading="lazy" width="640" height="420"></a></figure>
+
+<figure class="paper-figure">
+<a href="{{ '/images/papers/deviation_estimator_avg.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge figure: Faith, Interrupted: Can States Change Identity?">
+<img src="{{ '/images/papers/deviation_estimator.png' | relative_url }}" alt="Figure for Faith, Interrupted: Can States Change Identity?" loading="lazy" width="640" height="420">
+</a>
+</figure>
+
 </div>
 </article>
 
 <h2 style="color: #003366; border-bottom: 2px solid #003366; padding-bottom: 5px;">Published</h2>
-
 <article class="paper-row" markdown="1">
 <header class="paper-header">
 <h3 class="paper-title">Gender Gap in Reported Childcare Preferences among Parents</h3><p class="paper-coauthors">with <a href="https://sites.google.com/site/fpertold/">Filip Pertold</a> and <a href="https://sites.google.com/view/msoltes/home">Michal Šoltés</a></p>
