@@ -37,6 +37,7 @@ author_profile: true
 <span style="background-color: #003366; color: white; font-weight: bold; padding: 3px 10px; border-radius: 4px; font-size: 13px; margin-left: 8px;">Link</span>
 </a>
 </div>
+<p class="paper-coauthors">with <a href="https://sites.google.com/site/enkehavari/">Enkelejda Havari</a></p>
 </header>
 
 <div class="paper-body" markdown="1">
