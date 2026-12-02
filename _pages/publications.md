@@ -53,10 +53,6 @@ author_profile: true
 <p><em><span style="color: grey;">(2026) ASREC North America (California), CERGE-EI Brown Bag (Prague), ESPE (Helsinki), Kiel Institute for the World Economy (Berlin), Workshop on Gender and Economics (Luxembourg), IAAE (Lisbon), Women in Political Economy Workshop (Vienna); (2025) ASREC Europe Graduate Workshop (Copenhagen), CERGE-EI Applied Micro Seminar (Prague)</span></em></p>
 </details>
 
-<p style="color: grey; font-size: 16px; margin-top: 8px;">
-  Previously circulated as “Faith, Interrupted: Identity and Behavior After Forced Atheism”
-</p>
-
 </div>
 
 <figure class="paper-figure">
