@@ -96,7 +96,7 @@ author_profile: true
 <div class="paper-text" markdown="1">
 
 <p style="margin: 0 0 6px;"><em>Does having a stay-at-home mother influence children’s career preferences?</em></p>
-<p style="margin: 0;"><a href="[http://cerge-ei.cz/pdf/wp/Wp812.pdf](https://www.dropbox.com/scl/fi/r7lmeryk1c6bzib00a6ad/The_Effect_of_Longer_Maternal_care_on_Children_s_Occupation_Choices.pdf?rlkey=94e0vxes3vkhsb5sj60gdxo9m&dl=0)">[Latest Draft]</a></p>
+<p style="margin: 0;"><a href="https://www.dropbox.com/scl/fi/r7lmeryk1c6bzib00a6ad/The_Effect_of_Longer_Maternal_care_on_Children_s_Occupation_Choices.pdf?rlkey=94e0vxes3vkhsb5sj60gdxo9m&dl=0">[Latest Draft]</a></p>
 <p style="margin: 0;"><a href="http://cerge-ei.cz/pdf/wp/Wp812.pdf">[Working Paper January 2026]</a></p>
 
 <div class="paper-abstract">
