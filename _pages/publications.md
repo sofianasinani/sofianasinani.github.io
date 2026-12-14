@@ -96,7 +96,8 @@ author_profile: true
 <div class="paper-text" markdown="1">
 
 <p style="margin: 0 0 6px;"><em>Does having a stay-at-home mother influence children’s career preferences?</em></p>
-<p style="margin: 0;"><a href="http://cerge-ei.cz/pdf/wp/Wp812.pdf">[Article link]</a></p>
+<p style="margin: 0;"><a href="[http://cerge-ei.cz/pdf/wp/Wp812.pdf](https://www.dropbox.com/scl/fi/r7lmeryk1c6bzib00a6ad/The_Effect_of_Longer_Maternal_care_on_Children_s_Occupation_Choices.pdf?rlkey=94e0vxes3vkhsb5sj60gdxo9m&dl=0)">[Latest Draft]</a></p>
+<p style="margin: 0;"><a href="http://cerge-ei.cz/pdf/wp/Wp812.pdf">[Working Paper January 2026]</a></p>
 
 <div class="paper-abstract">
 <p>This paper investigates whether a mother's extended provision of full-time childcare shapes her children's preferences for occupation choices. I analyze a natural experiment in the Czech Republic that extended parental allowances by one year. This induced many mothers to remain out of the workplace and caused them to face a higher likelihood of long-term unemployment. This shift reinforced a more traditional, mother-as-homemaker dynamic within households. Using a regression discontinuity design, I measure their children's later occupational preferences via their university applications. I find that boys who were exposed to the reform during early childhood were 20% less likely to apply to stereotypically feminine fields in adulthood, with no corresponding effect observed for girls.</p>
