@@ -95,12 +95,13 @@ author_profile: true
 <div class="paper-body" markdown="1">
 <div class="paper-text" markdown="1">
 
-<p style="margin: 0 0 6px;"><em>Does having a stay-at-home mother influence children’s career preferences?</em></p>
+<p style="margin: 0 0 6px;"><em>Does the time mothers spend out of employment caring for their children affect the occupations their sons and daughters subsequently consider?</em></p>
 <p style="margin: 0;"><a href="https://www.dropbox.com/scl/fi/r7lmeryk1c6bzib00a6ad/The_Effect_of_Longer_Maternal_care_on_Children_s_Occupation_Choices.pdf?rlkey=94e0vxes3vkhsb5sj60gdxo9m&dl=0">[Latest Draft]</a></p>
 <p style="margin: 0;"><a href="http://cerge-ei.cz/pdf/wp/Wp812.pdf">[Working Paper January 2026]</a></p>
 
 <div class="paper-abstract">
-<p>This paper investigates whether a mother's extended provision of full-time childcare shapes her children's preferences for occupation choices. I analyze a natural experiment in the Czech Republic that extended parental allowances by one year. This induced many mothers to remain out of the workplace and caused them to face a higher likelihood of long-term unemployment. This shift reinforced a more traditional, mother-as-homemaker dynamic within households. Using a regression discontinuity design, I measure their children's later occupational preferences via their university applications. I find that boys who were exposed to the reform during early childhood were 20% less likely to apply to stereotypically feminine fields in adulthood, with no corresponding effect observed for girls.</p>
+<p>I study a 1995 reform in the Czech Republic that extended parental allowances from three to four years while leaving job protection at three years. The extension induced mothers to stay home with their children beyond the period for which they could return to their previous jobs. Using administrative data on university applications, I compare the field-of-study choices of children born just before and after the eligibility cutoff in a regression discontinuity design. I find that boys eligible for the extension were 0.9 pp (approximately 20%) less likely to submit at least one application to a highly female-dominated program. I find no corresponding effect for girls. High school track choice accounts for only 3.9% of the decline among boys, and I find no significant increase in their applications to STEM programs. The results suggest that policies encouraging mothers to provide care at home can also
+affect sons’ willingness to pursue occupations traditionally associated with women.</p>
 </div>
 
 <details>
