@@ -13,9 +13,10 @@ author_profile: true
 .paper-heading > a { flex: 0 0 auto; white-space: nowrap; }
 .paper-heading > a span { margin-left: 0 !important; }
 .paper-header .paper-coauthors { font-size: 16px; line-height: 1.4; margin: 6px 0 0; }
-.paper-body { display: grid; grid-template-columns: minmax(0, 65fr) minmax(0, 35fr); gap: 28px; align-items: start; }
+.paper-body { display: grid; grid-template-columns: minmax(0, 65fr) minmax(0, 35fr); gap: 28px; align-items: start; margin-top: 12px; }
 .paper-text > p:first-child { margin-top: 0; }
 .paper-abstract { font-size: 16px; line-height: 1.55; margin: 12px 0; }
+.paper-text > .paper-abstract:first-child { margin-top: 0; }
 .paper-abstract p { margin: 0 0 10px; }
 .paper-body .paper-figure { width: 100%; max-width: none; margin: 0; }
 .paper-figure a { display: block; cursor: zoom-in; }
@@ -39,10 +40,10 @@ author_profile: true
 </div>
 </header>
 
+<p style="margin: 0;"><em>Can a state force people to change their identity, or only how they express it?</em></p>
+
 <div class="paper-body" markdown="1">
 <div class="paper-text" markdown="1">
-
-<p><em>Can a state force people to change their identity, or only how they express it?</em></p>
 
 <div class="paper-abstract">
 <p>Can authoritarian states reshape identity by policing visible markers? We study Albania's 1967 religion ban using administrative records for four million citizens and post-Communist surveys. The campaign sharply reduced religious naming and promoted secular Albanian names, especially in less literate districts where anticipated monitoring and the costs of noncompliance may have been greater. Larger naming declines were associated with modestly more out-group marriage among younger men, but not among older cohorts. Later-born cohorts report weaker religious socialization but no broad changes in current religiosity or political values. Coercion can change public identity without broadly remaking private conviction.</p>
@@ -65,15 +66,18 @@ author_profile: true
 </article>
 
 <h2 style="color: #003366; border-bottom: 2px solid #003366; padding-bottom: 5px;">Published</h2>
+
 <article class="paper-row" markdown="1">
 <header class="paper-header">
-<h3 class="paper-title">Gender Gap in Reported Childcare Preferences among Parents</h3><p class="paper-coauthors">with <a href="https://sites.google.com/site/fpertold/">Filip Pertold</a> and <a href="https://sites.google.com/view/msoltes/home">Michal Šoltés</a></p>
+<h3 class="paper-title">Gender Gap in Reported Childcare Preferences among Parents</h3>
+<p class="paper-coauthors">with <a href="https://sites.google.com/site/fpertold/">Filip Pertold</a> and <a href="https://sites.google.com/view/msoltes/home">Michal Šoltés</a></p>
 </header>
-<div class="paper-body" markdown="1">
-<div class="paper-text" markdown="1">
 
 <p style="margin: 0 0 12px;">Review of Economics of the Household, February 2025 <a href="https://link.springer.com/article/10.1007/s11150-025-09764-7">[Article link]</a></p>
 <p style="margin: 0;"><em>Do mothers and fathers differ in their willingness to stay home to care for their children?</em></p>
+
+<div class="paper-body" markdown="1">
+<div class="paper-text" markdown="1">
 
 <div class="paper-abstract">
 <p>
@@ -82,7 +86,13 @@ author_profile: true
 </div>
 
 </div>
-<figure class="paper-figure"><a href="{{ "/images/papers/gender_gap.png" | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge figure: Gender Gap in Reported Childcare Preferences among Parents"><img src="{{ "/images/papers/gender_gap.png" | relative_url }}" alt="Figure for Gender Gap in Reported Childcare Preferences among Parents" loading="lazy" width="640" height="420"></a></figure>
+
+<figure class="paper-figure">
+<a href="{{ '/images/papers/gender_gap.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge figure: Gender Gap in Reported Childcare Preferences among Parents">
+<img src="{{ '/images/papers/gender_gap.png' | relative_url }}" alt="Figure for Gender Gap in Reported Childcare Preferences among Parents" loading="lazy" width="640" height="420">
+</a>
+</figure>
+
 </div>
 </article>
 
@@ -92,12 +102,13 @@ author_profile: true
 <header class="paper-header">
 <h3 class="paper-title">The Effect of Longer Maternal Care on Children's Occupation Choices </h3>
 </header>
-<div class="paper-body" markdown="1">
-<div class="paper-text" markdown="1">
 
 <p style="margin: 0 0 6px;"><em>Does the time mothers spend out of employment caring for their children affect the occupations their sons and daughters subsequently consider?</em></p>
 <p style="margin: 0;"><a href="https://www.dropbox.com/scl/fi/r7lmeryk1c6bzib00a6ad/The_Effect_of_Longer_Maternal_care_on_Children_s_Occupation_Choices.pdf?rlkey=94e0vxes3vkhsb5sj60gdxo9m&dl=0">[Latest Draft]</a></p>
 <p style="margin: 0;"><a href="http://cerge-ei.cz/pdf/wp/Wp812.pdf">[Working Paper January 2026]</a></p>
+
+<div class="paper-body" markdown="1">
+<div class="paper-text" markdown="1">
 
 <div class="paper-abstract">
 <p>I study a 1995 reform in the Czech Republic that extended parental allowances from three to four years while leaving job protection at three years. The extension induced mothers to stay home with their children beyond the period for which they could return to their previous jobs. Using administrative data on university applications, I compare the field-of-study choices of children born just before and after the eligibility cutoff in a regression discontinuity design. I find that boys eligible for the extension were 0.9 pp (approximately 20%) less likely to submit at least one application to a highly female-dominated program. I find no corresponding effect for girls. High school track choice accounts for only 3.9% of the decline among boys, and I find no significant increase in their applications to STEM programs. The results suggest that policies encouraging mothers to provide care at home can also
@@ -119,7 +130,13 @@ affect sons’ willingness to pursue occupations traditionally associated with w
 </details>
 
 </div>
-<figure class="paper-figure"><a href="{{ "/images/papers/maternal_care.png" | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge figure: The Effect of Longer Maternal Care on Children's Occupation Choices"><img src="{{ "/images/papers/maternal_care.png" | relative_url }}" alt="Figure for The Effect of Longer Maternal Care on Children's Occupation Choices" loading="lazy" width="640" height="420"></a></figure>
+
+<figure class="paper-figure">
+<a href="{{ '/images/papers/maternal_care.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge figure: The Effect of Longer Maternal Care on Children's Occupation Choices">
+<img src="{{ '/images/papers/maternal_care.png' | relative_url }}" alt="Figure for The Effect of Longer Maternal Care on Children's Occupation Choices" loading="lazy" width="640" height="420">
+</a>
+</figure>
+
 </div>
 </article>
 
@@ -128,11 +145,12 @@ affect sons’ willingness to pursue occupations traditionally associated with w
 <h3 class="paper-title">Income Shocks and Firm Size in India</h3>
 <p class="paper-coauthors">with <a href="https://sites.google.com/view/andreasmenzel/home/">Andreas Menzel</a></p>
 </header>
-<div class="paper-body" markdown="1">
-<div class="paper-text" markdown="1">
 
 <p style="margin: 0 0 6px;"><em>Do increases in local incomes lead firms to hire more workers?</em></p>
 <p style="margin: 0;">[Draft available upon request]</p>
+
+<div class="paper-body" markdown="1">
+<div class="paper-text" markdown="1">
 
 <div class="paper-abstract">
 <p>
@@ -141,7 +159,12 @@ affect sons’ willingness to pursue occupations traditionally associated with w
 </div>
 
 </div>
-<figure class="paper-figure"><a href="{{ "/images/papers/india_ec.png" | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge figure: Income Shocks and Firm Size in India"><img src="{{ "/images/papers/india_ec.png" | relative_url }}" alt="Figure for Income Shocks and Firm Size in India" loading="lazy" width="640" height="420"></a></figure>
+
+<figure class="paper-figure">
+<a href="{{ '/images/papers/india_ec.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Enlarge figure: Income Shocks and Firm Size in India">
+<img src="{{ '/images/papers/india_ec.png' | relative_url }}" alt="Figure for Income Shocks and Firm Size in India" loading="lazy" width="640" height="420">
+</a>
+</figure>
+
 </div>
 </article>
-
